@@ -8,4 +8,5 @@ body {
   flex-direction: column;
   gap: 15px;
   align-items: flex-start;
+  background-color: darkgrey;
 }
